@@ -1,0 +1,10 @@
+{
+  "name": "vn-food-safety-atvstp-dossier",
+  "version": "1.0.0",
+  "description": "Thẩm định nhãn thực phẩm NĐ 43/2017 & NĐ 111/2021, phân loại Tự công bố NĐ 15/2018, kiểm tra phiếu kiểm nghiệm ISO/IEC 17025 và xuất Bản tự công bố Mẫu số 01 chuẩn NĐ 30/2020.",
+  "author": "VBC",
+  "license": "MIT",
+  "skills": [
+    "skills/vn-food-safety-atvstp-dossier"
+  ]
+}

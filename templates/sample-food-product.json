@@ -1,0 +1,80 @@
+{
+  "company": {
+    "name": "CONG TY TNHH THUC PHAM MAU VBC",
+    "tax_code": "0100000000",
+    "address": "Số 10 Đường Mẫu, Phường Trung Hòa, Quận Cầu Giấy, Thành phố Hà Nội, Việt Nam",
+    "phone": "024 0000 0000",
+    "email": "lienhe@example.com",
+    "representative": "Nguyễn Văn Mẫu"
+  },
+  "product": {
+    "name": "Trà Thảo Mộc Hoa Cúc Mật Ong VBC",
+    "category": "tra_thao_moc",
+    "origin_type": "trong_nuoc",
+    "origin_country": "Việt Nam",
+    "declaration_number": "01/VBC/2026",
+    "declaration_date": "2026-12-18",
+    "declaration_location": "Hà Nội",
+    "packaging": "Hộp giấy chứa 20 túi lọc x 2g, bao gói màng PP/PE đạt chuẩn tiếp xúc thực phẩm",
+    "shelf_life": "24 tháng kể từ ngày sản xuất",
+    "has_new_additive_or_non_listed": false,
+    "target_group": "Người trưởng thành và trẻ em trên 3 tuổi"
+  },
+  "label": {
+    "product_name": "Trà Thảo Mộc Hoa Cúc Mật Ong VBC",
+    "responsible_entity": "CONG TY TNHH THUC PHAM MAU VBC - Số 10 Đường Mẫu, Phường Trung Hòa, Quận Cầu Giấy, Thành phố Hà Nội",
+    "importer_info": "",
+    "origin": "Sản xuất tại Việt Nam",
+    "net_weight": "40 g (20 túi lọc x 2 g)",
+    "manufacture_date": "Xem trên bao bì (NSX: dd/mm/yyyy)",
+    "expiry_date": "24 tháng kể từ NSX (HSD: dd/mm/yyyy)",
+    "ingredients": "Hoa cúc khô (70%), cỏ ngọt (15%), táo đỏ (10%), bột mật ong (5%)",
+    "warnings": "Không sử dụng sản phẩm khi đã hết hạn sử dụng hoặc bao bì bị rách, ẩm mốc. Người dị ứng với phấn hoa hoặc mật ong cần thận trọng khi sử dụng.",
+    "usage_instructions": "Cho 01 túi lọc vào 200 ml nước sôi, hãm trong 3 đến 5 phút rồi thưởng thức. Có thể dùng nóng hoặc thêm đá.",
+    "storage_instructions": "Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp.",
+    "declaration_code": "01/VBC/2026"
+  },
+  "lab_test": {
+    "report_number": "PKN-2026-000123",
+    "test_report_date": "2026-10-15",
+    "lab_name": "Trung tâm Kiểm nghiệm An toàn Thực phẩm Mẫu (VILAS 000)",
+    "iso_17025_accredited": true,
+    "tested_criteria": [
+      {
+        "name": "Tổng số vi sinh vật hiếu khí",
+        "unit": "CFU/g",
+        "limit": "<= 10^4",
+        "result": "1.2 x 10^2",
+        "regulation": "QCVN 8-3:2012/BYT"
+      },
+      {
+        "name": "Escherichia coli",
+        "unit": "CFU/g",
+        "limit": "<= 10^1",
+        "result": "Không phát hiện",
+        "regulation": "QCVN 8-3:2012/BYT"
+      },
+      {
+        "name": "Tổng số bào tử nấm men, nấm mốc",
+        "unit": "CFU/g",
+        "limit": "<= 10^2",
+        "result": "< 10",
+        "regulation": "QCVN 8-3:2012/BYT"
+      },
+      {
+        "name": "Chì (Pb)",
+        "unit": "mg/kg",
+        "limit": "<= 2.0",
+        "result": "Không phát hiện",
+        "regulation": "QCVN 8-2:2011/BYT"
+      },
+      {
+        "name": "Aflatoxin tổng số (B1, B2, G1, G2)",
+        "unit": "µg/kg",
+        "limit": "<= 10",
+        "result": "Không phát hiện",
+        "regulation": "QCVN 8-1:2011/BYT"
+      }
+    ]
+  }
+}
